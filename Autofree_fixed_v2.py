@@ -27,8 +27,8 @@ atexit.register(lambda: os.remove(PID_FILE) if os.path.exists(PID_FILE) else Non
 # ═══════════════════════════════════════════
 # CẤU HÌNH — ĐIỀN VÀO
 # ═══════════════════════════════════════════
-BOT_TOKEN       = "YOUR_BOT_TOKEN_HERE"
-ADMIN_ID        = 0
+BOT_TOKEN       = "8883133740:AAFE9D78KOoV_p_J-qJng3unLy94LJ93ND0"
+ADMIN_ID        = 7749647263
 ADMIN_USERNAME  = "@DENIUS09"
 REQUIRED_GROUP  = "@deniusthongbao"
 GROUP_LINK      = "https://t.me/deniusthongbao"
